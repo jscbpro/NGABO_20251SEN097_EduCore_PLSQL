@@ -20,4 +20,5 @@ NGABO_20251SEN097_EduCore/
 ├── triggers/     # Audit and data-integrity triggers
 ├── data/         # Seed scripts and sample dataset loaders (e.g., OULAD)
 ├── tests/        # PL/SQL test blocks and exception verification scripts
+├── docs/       
 └── README.md
