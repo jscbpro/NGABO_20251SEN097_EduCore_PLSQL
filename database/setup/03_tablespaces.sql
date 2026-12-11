@@ -1,3 +1,9 @@
+-- Name: Ngabo
+-- Student ID: 20251SEN097
+-- Group: C
+-- Project Name: EduCore
+-- Purpose: Create educore_data, educore_idx, and educore_temp tablespaces and configure ngabo_admin
+
 WHENEVER SQLERROR EXIT FAILURE
 
 ALTER SESSION SET CONTAINER = c_20251sen097_ngabo_educore_db;

@@ -1,3 +1,9 @@
+-- Name: Ngabo
+-- Student ID: 20251SEN097
+-- Group: C
+-- Project Name: EduCore
+-- Purpose: Display current CDB archive log mode and explain CDB vs. PDB scope
+
 WHENEVER SQLERROR EXIT FAILURE
 
 -- Archive logging protects the shared redo log stream and recovery across all

@@ -1,3 +1,9 @@
+-- Name: Ngabo
+-- Student ID: 20251SEN097
+-- Group: C
+-- Project Name: EduCore
+-- Purpose: Verify PDB status, ngabo_admin tablespaces, tablespace sizing/autoextend, and archive log mode
+
 WHENEVER SQLERROR EXIT FAILURE
 
 SET LINESIZE 140

@@ -1,3 +1,9 @@
+-- Name: Ngabo
+-- Student ID: 20251SEN097
+-- Group: C
+-- Project Name: EduCore
+-- Purpose: Ensure ngabo_admin exists inside c_20251sen097_ngabo_educore_db with DBA role
+
 WHENEVER SQLERROR EXIT FAILURE
 
 ALTER SESSION SET CONTAINER = c_20251sen097_ngabo_educore_db;

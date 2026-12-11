@@ -1,3 +1,9 @@
+-- Name: Ngabo
+-- Student ID: 20251SEN097
+-- Group: C
+-- Project Name: EduCore
+-- Purpose: Create/open PDB c_20251sen097_ngabo_educore_db and save its state
+
 WHENEVER SQLERROR EXIT FAILURE
 
 -- 1. Create the PDB
